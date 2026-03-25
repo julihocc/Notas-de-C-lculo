@@ -113,5 +113,12 @@ A continuación se presentan las reglas más comunes que utilizaremos en clase:
 = Ejercicios de Práctica
 
 1. Calcula el siguiente límite: $lim_(x arrow 2) (x^2 - 4) / (x - 2)$.
+
+#box_note("Solución Ejercicio 1", [
+  Para resolver este límite, factorizamos el numerador como una diferencia de cuadrados:
+  $ (x^2 - 4) / (x - 2) = ((x - 2)(x + 2)) / (x - 2) $
+  Cancelando el término $(x - 2)$, obtenemos:
+  $ lim_(x arrow 2) (x + 2) = 2 + 2 = 4 $
+])
 2. Deriva la función $g(x) = sqrt(x) + 1/x$.
 3. Encuentra la pendiente de la recta tangente a $y = x^2$ en el punto $(1, 1)$.
